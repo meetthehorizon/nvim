@@ -7,6 +7,7 @@ require('conform').setup {
       lua = true,
       python = true,
       go = true,
+      rust = true,
       toml = true,
     }
     if enabled_filetypes[vim.bo[bufnr].filetype] then

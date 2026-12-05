@@ -11,7 +11,7 @@ neovim = "0.12.6"
 # Runtimes needed to install/run the tools below.
 node = "26.12.0" # npm-based LSPs (pyright, ts_ls, bashls, fish_lsp, yamlls, markdownlint)
 go = "1.27.2"    # builds gopls, goimports, gofumpt from source
-rust = "1.99.1"  # rustfmt
+rust = { version = "1.99.1", components = ["rust-analyzer"] }  # cargo, rustc, rustfmt, clippy, rust-analyzer
 
 # --- LSP servers (configured in lua/plugin/code/lsp.lua) ---
 "github:clangd/clangd" = "23.1.0"                    # C/C++

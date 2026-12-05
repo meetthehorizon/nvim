@@ -78,6 +78,15 @@ local servers = {
   },
   fish_lsp = {},
   yamlls = {},
+  rust_analyzer = {
+    settings = {
+      ['rust-analyzer'] = {
+        check = {
+          command = 'clippy', -- Use clippy for lint diagnostics (change to 'cargo check' for faster checks)
+        },
+      },
+    },
+  },
   lua_ls = {
     on_init = function(client)
       client.server_capabilities.documentFormattingProvider = false
